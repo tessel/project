@@ -116,3 +116,7 @@ The following web services are hosted on Dokku:
 The following web service is hosted on Google App Engine:
 
 * crash-reporter.tessel.io
+
+## HTTPS Certificate Renewal
+
+The TLS certificate for tessel.io expired on June 15, 2021. Renewal must be performed on the Bocoup infrastructure hosting tessel.io.
